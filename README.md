@@ -42,7 +42,7 @@ This is a source-based synthesis, not controlled in-house damage testing or PvP 
 
 Each public guide answers a different player task: `/` is the independent PvE tier list; `/starters/` is the factual starter comparison; `/best-starter/` answers the low-friction starter-choice question; `/catching/` explains capture decisions; `/lush-longtrail/` is a target-first route planner; `/evolution/` covers level and item requirements; `/stats/` explains individual stat rolls and investment; `/about/` documents methods and source limits; `/privacy/` describes site data handling. Avoid producing near-identical pages for slight keyword variants. Expand a page only when there is additional verified utility.
 
-Do not copy paragraphs, screenshots, distinctive table layouts, artwork or phrasing from other sites. Capture percentages and patch distributions are attributed community snapshots; route prioritization and explanations are original synthesis, not original gameplay measurements. Star Point ranges are attributed reference data; the comparison workflow is original.
+Do not copy paragraphs, screenshots, distinctive table layouts, artwork or phrasing from other sites. Capture percentages and patch distributions are attributed community snapshots; route prioritization and explanations are original synthesis, not original gameplay measurements. The expected-throws column is our 1 ÷ probability calculation under a fixed-odds assumption. Star Point ranges are attributed reference data; the comparison workflow is original.
 
 ## Update process
 
