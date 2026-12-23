@@ -62,7 +62,7 @@ The site uses game and character names in plain text to identify the subject mat
 
 ## Privacy and affiliation
 
-The site currently has no login, forms, site-configured analytics or advertising pixels. Vercel may process technical request information as described in [its Privacy Notice](https://vercel.com/legal/privacy-notice). The site is an independent fan-made guide and is not affiliated with or endorsed by Eleon Co. or Roblox Corporation. Roblox is a trademark of Roblox Corporation. No advertising, affiliate links, paid placements or sponsorships are currently configured.
+The site currently has no login, forms, Google Analytics 4, advertising pixels or affiliate tracking. It is being configured for Vercel Web Analytics; page-view collection starts only after the feature is enabled in the Vercel project dashboard and the deployed script is active. Vercel describes the aggregate analytics data and session handling in its [Web Analytics privacy documentation](https://vercel.com/docs/analytics/privacy-policy). Vercel may also process technical request information as described in [its Privacy Notice](https://vercel.com/legal/privacy-notice). The site is an independent fan-made guide and is not affiliated with or endorsed by Eleon Co. or Roblox Corporation. Roblox is a trademark of Roblox Corporation. No advertising, affiliate links, paid placements or sponsorships are currently configured.
 
 ## References
 
