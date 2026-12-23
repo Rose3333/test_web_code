@@ -8,6 +8,7 @@ A static multi-page fan guide for Roblox Eleons. Built with plain HTML, CSS, SVG
 - `starters/index.html` — factual comparison of all three starter lines.
 - `best-starter/index.html` — decision-first recommendation for the best starter by player priority.
 - `privacy/index.html` — privacy notice for the current static site setup.
+- `about/index.html` — editorial method, source standards, correction process and conservative IP/asset policy.
 - `robots.txt` and `sitemap.xml` — crawler rules and canonical URL list.
 - `og-image.png` — 1200×630 social sharing image; `og-image.svg` is the editable vector source.
 - `favicon.svg` — site icon.
@@ -19,6 +20,9 @@ Connect this GitHub repository to Vercel and use the `main` branch. No framework
 The current canonical base URL is `https://testwebcode.vercel.app`. After a custom domain is purchased and assigned as the Vercel primary domain, update canonical URLs, social URLs, `robots.txt` and `sitemap.xml` to that hostname. Configure the www hostname as a redirect to the canonical hostname.
 
 ## Editorial method
+
+The visible FAQ is written for readers. FAQPage JSON-LD is intentionally not used because Google stopped showing FAQ rich results in Search in May 2026. Do not re-add structured data solely to chase a result feature that is no longer available.
+
 
 S/A/B/C/D labels are independent editorial judgments, not copied tier placements from another publisher. The current PvE rubric compares:
 
@@ -42,9 +46,13 @@ Review game changes and well-sourced community testing every 2–3 days during t
 
 Current content was last reviewed December 23, 2026. All rankings are provisional and may change with patches and better evidence.
 
+## Content rights and affiliation
+
+The site uses game and character names in plain text to identify the subject matter. The current favicon and social-sharing graphic are original typography/shape designs; the pages do not embed Roblox logos, game screenshots, character artwork, avatars, game UI, audio, video or extracted game files. Do not add third-party game or wiki assets unless the relevant rights holder or licence expressly permits the exact use. Giving credit or linking to a source is not, by itself, permission to reproduce its images or text. Do not imply official affiliation or endorsement. See `about/index.html` for the full editorial and asset-use policy.
+
 ## Privacy and affiliation
 
-The site currently has no login, forms, site-configured analytics or advertising pixels. Vercel may process technical request information as described in [its Privacy Notice](https://vercel.com/legal/privacy-notice). The site is an independent fan-made guide and is not affiliated with or endorsed by Eleon Co. or Roblox Corporation. Roblox is a trademark of Roblox Corporation.
+The site currently has no login, forms, site-configured analytics or advertising pixels. Vercel may process technical request information as described in [its Privacy Notice](https://vercel.com/legal/privacy-notice). The site is an independent fan-made guide and is not affiliated with or endorsed by Eleon Co. or Roblox Corporation. Roblox is a trademark of Roblox Corporation. No advertising, affiliate links, paid placements or sponsorships are currently configured.
 
 ## References
 
