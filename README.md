@@ -6,9 +6,12 @@ A responsive, single-page aesthetic personality quiz built with plain HTML, CSS,
 
 Open `index.html` in a modern browser.
 
-## Deploy with GitHub Pages
+## Publish with GitHub Pages
 
-This repository includes a GitHub Actions workflow at `.github/workflows/pages.yml`. In the repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. The workflow will deploy the site on each push to `main`.
+1. Open **Settings → Pages** in this repository.
+2. Under **Build and deployment**, choose **Deploy from a branch**.
+3. Select branch **main** and folder **/(root)**, then click **Save**.
+4. Wait for GitHub Pages to publish the site. The URL will appear on the Pages settings screen. It will usually be `https://rose3333.github.io/test_web_code/`.
 
 ## Features
 
@@ -27,6 +30,5 @@ The quiz runs entirely in the visitor's browser. Answers are not sent to a serve
 
 - `index.html` — complete website
 - `.nojekyll` — static-site marker
-- `.github/workflows/pages.yml` — automatic GitHub Pages deployment
 
 The site is an original implementation inspired by the general idea of aesthetic personality quizzes; it does not copy another site's source code or branding.
