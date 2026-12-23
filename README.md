@@ -9,7 +9,7 @@ A responsive, static guide site for Roblox Eleons. Built with plain HTML, CSS, S
 - `best-starter/index.html` — direct recommendation for the best starter by play style.
 - `robots.txt` — crawler rules and sitemap location.
 - `sitemap.xml` — canonical URLs and last-modified dates.
-- `og-image.svg` — social sharing image (1200×630).
+- `og-image.png` — 1200×630 PNG social sharing image; `og-image.svg` is kept as the editable vector source.
 - `favicon.svg` — site icon.
 
 ## Hosting
