@@ -4,7 +4,7 @@ A static multi-page fan guide for Roblox Eleons. Built with plain HTML, CSS, SVG
 
 ## Pages and files
 
-- `index.html` — independent PvE tier list, transparent editorial rubric, evidence links and FAQ.
+- `index.html` — independent PvE tier list with 21 provisional, source-linked placements, starter advice and FAQ.
 - `starters/index.html` — factual comparison of all three starter lines.
 - `best-starter/index.html` — decision-first recommendation for the best starter by player priority.
 - `privacy/index.html` — privacy notice for the current static site setup.
@@ -12,7 +12,7 @@ A static multi-page fan guide for Roblox Eleons. Built with plain HTML, CSS, SVG
 - `lush-longtrail/index.html` — target-to-patch planner, hidden Freever route and route resources.
 - `evolution/index.html` — level-based and item-based evolution reference with uncertainty labels.
 - `stats/index.html` — six stats, Star Point grades, natures and Training Point decisions.
-- `about/index.html` — editorial method, source standards, correction process and conservative IP/asset policy.
+- `about/index.html` — full tier rubric, source confidence, 18-entry remaining research queue, ranking sources, correction process and IP/asset policy.
 - `robots.txt` and `sitemap.xml` — crawler rules and canonical URL list.
 - `og-image.png` — 1200×630 social sharing image; `og-image.svg` is the editable vector source.
 - `favicon.svg` — site icon.
@@ -54,7 +54,7 @@ Review game changes and well-sourced community testing every 2–3 days during t
 4. Update `lastmod` in `sitemap.xml`.
 5. Commit to `main`; Vercel's Git integration deploys from the branch.
 
-Current content was last reviewed December 23, 2026. All rankings are provisional and may change with patches and better evidence.
+Current content was last reviewed December 23, 2026. The list contains 21 provisional ranked entries and 18 unranked research-queue entries. Placements may change with patches and better evidence.
 
 ## Content rights and affiliation
 
