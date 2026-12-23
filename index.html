@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="An independent, provisional Eleons PvE tier list with source-linked S–D picks, unranked roster entries, starter advice and a transparent editorial method.">
+  <meta name="description" content="Independent Eleons PvE tier list with provisional, source-linked rankings, starter comparisons, catch planning, evolution paths and stat guides.">
   <meta name="robots" content="index,follow,max-image-preview:large">
   <meta name="theme-color" content="#0b1020">
   <link rel="canonical" href="https://testwebcode.vercel.app/">
@@ -130,6 +130,12 @@
     .info-card ul { margin: 0; padding-left: 18px; }
     .info-card li + li { margin-top: 5px; }
     .starter-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 13px; }
+    .guide-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+    .guide-card { padding:20px; border:1px solid var(--line); border-radius:16px; background:var(--panel); }
+    .guide-card .guide-label { color:var(--lime); font-size:9px; font-weight:900; letter-spacing:.13em; text-transform:uppercase; }
+    .guide-card h3 { margin:9px 0 7px; font:400 23px var(--serif); }
+    .guide-card p { margin:0; color:var(--muted); font-size:11px; line-height:1.75; }
+    .guide-card a { display:inline-block; margin-top:12px; color:var(--lime); font-size:10px; font-weight:900; text-decoration:none; border-bottom:1px solid rgba(201,243,106,.35); }
     .starter { padding: 22px; border: 1px solid var(--line); border-radius: 17px; background: var(--panel); }
     .starter-tag { display: inline-flex; padding: 6px 9px; border-radius: 999px; background: rgba(201,243,106,.1); color: var(--lime); font-size: 8px; font-weight: 900; letter-spacing: .12em; text-transform: uppercase; }
     .starter h3 { margin: 14px 0 4px; font: 400 24px var(--serif); }
@@ -185,7 +191,7 @@
       .tier-content { padding: 11px; }
       .tier-intro { align-items: flex-start; }
       .pick-grid { grid-template-columns: 1fr; }
-      .method-grid, .starter-grid, .source-list { grid-template-columns: 1fr; }
+      .method-grid, .starter-grid, .guide-grid, .source-list { grid-template-columns: 1fr; }
       .content-section { padding-top: 58px; }
       .content-section.alt { margin-top: 60px; padding: 54px 0; }
       .route-callout { grid-template-columns: 1fr; }
@@ -222,6 +228,7 @@
       <nav class="nav" aria-label="Main navigation">
         <a href="#rankings">Tier List</a>
         <a href="/starters/">Starter Guide</a>
+        <a href="#guides">Field Guides</a>
         <a href="/about/">About</a>
         <a href="#faq">FAQ</a>
         <a class="nav-play" href="https://www.roblox.com/games/135338626509366/Eleons" target="_blank" rel="noopener noreferrer">Play Eleons ↗</a>
@@ -234,7 +241,7 @@
       <div>
         <p class="eyebrow">Last updated: 2026-12-23 · Launch-week PvE snapshot</p>
         <h1>Eleons <span>Tier List</span></h1>
-        <p class="hero-copy">Which Eleons look most useful for PvE progression? Use this provisional, source-linked guide to compare documented matchups, skills, passives and team roles—while keeping entries unranked when the public evidence is not strong enough.</p>
+        <p class="hero-copy">Compare Eleons by their documented PvE roles, then plan the practical parts of a run: which starter fits the first gym, where to search on the opening route, how catch odds change, and what the stat grades actually mean. Rankings remain provisional where the evidence is incomplete.</p>
         <div class="hero-actions">
           <a class="button" href="#rankings">Browse rankings ↓</a>
           <a class="button secondary" href="#starters">Best starter?</a>
@@ -325,11 +332,7 @@
   <p>These names are tracked as part of the wider roster, but they are not assigned a tier until their current typing, skills, passive effects and practical battle role can be checked against usable sources. No score is inferred from a name or appearance.</p></div>
   <div class="unconfirmed-names"><span>Pestipith</span><span>Slimpture</span><span>Serrukey</span><span>Swordvereign</span><span>Orchardgami</span><span>Pyrurnace</span><span>Dranipulse</span><span>Symphonifly</span><span>Knighterrier</span><span>Morswirl</span><span>Dullahand</span><span>Fountal</span><span>Wuchimian</span><span>Merriswing</span><span>Onisage</span><span>Quiquill</span><span>Durgeode</span><span>Orbacle</span><span>Bouquedra</span><span>Morbrave</span><span>Morslice</span><span>Morsplit</span><span>Morfloat</span><span>Malcider</span><span>Peelagon</span><span>Morsanct</span></div>
 </section>
-<section class="unconfirmed" aria-labelledby="unconfirmed-types-title">
-  <div class="unconfirmed-head"><p class="section-kicker">Data check</p><h3 id="unconfirmed-types-title">Unconfirmed typing</h3>
-  <p>These entries remain outside the ranked tiers because the public references currently used by this guide do not establish their typing with enough confidence. We will only add a type after it can be cross-checked.</p></div>
-  <div class="unconfirmed-names"><span>Morfloof</span><span>Morblitz</span><span>Victrious</span><span>Puppetear</span><span>Morspark</span><span>Morquartz</span><span>Mormyth</span><span>Morcrylic</span><span>Morfiesta</span><span>Umbrystal</span><span>Shinark</span><span>Callipea</span><span>Inscenchant</span><span>Caterpen</span><span>Squachess</span><span>Morgician</span><span>Morsilk</span><span>Morthorn</span><span>Illumeow</span><span>Jackabean</span></div>
-</section>
+<div class="unconfirmed" aria-label="Type verification note"><div class="unconfirmed-head"><p class="section-kicker">Type verification</p><h3>Not every public type label is confirmed</h3><p>Some community roster entries are explicitly marked as estimates based on appearance or limited battle evidence. This guide does not use an estimated type as a confirmed ranking fact. Check the in-game battle indicator and current Eleon-Pedia entry before building around a disputed matchup. See the <a href="https://bloxinformer.com/wikis/eleons/type-chart/" target="_blank" rel="noopener noreferrer">community type chart and its confidence notes</a>.</p></div></div>
       <p class="micro-note">These are independent editorial placements based on publicly documented types, skills, passive effects, matchups and progression details. This is not a controlled damage benchmark or a PvP win-rate ranking. Species without enough comparable kit data remain unranked.</p>
     </section>
 
@@ -362,7 +365,7 @@
         <p><strong style="color:var(--lime)">S:</strong> exceptional documented utility across common PvE situations. <strong style="color:var(--blue)">A:</strong> strong with a meaningful but manageable limitation. <strong style="color:var(--violet)">B:</strong> a useful specialist. <strong style="color:var(--orange)">C:</strong> below-average general value supported by evidence. <strong style="color:var(--red)">D:</strong> consistently poor performance supported by evidence. C and D remain open until evidence supports placements.</p>
       </article>
       <article class="info-card"><h3>Evidence and confidence</h3>
-        <p>We prefer direct in-game descriptions and official update notes when available, then compare public community references. If a detail is missing, disputed or based on an estimate, we label the limitation or leave the Eleon unranked. This guide does not claim developer access or controlled in-house testing.</p>
+        <p>We prefer direct in-game descriptions and official update notes when available, then compare public community references. One current public type-chart reference says roughly half of matchup cells are confirmed in the game menu, while other cells draw on player tests; it flags some Metal interactions and hits on Dark or Psychic targets as less certain. We therefore do not treat every community type label as equally conclusive.</p>
       </article>
       <article class="info-card"><h3>What “provisional” means</h3>
         <p>The current placements are source-based editorial judgments made while the public data set is still developing. They may change when better evidence, clear in-game verification or meaningful balance updates become available. A source link supports a factual detail; it does not mean that source endorses our tier placement.</p>
@@ -400,7 +403,7 @@
         <article class="starter">
           <span class="starter-tag">Best for beginners</span>
           <h3>Scoraptor</h3><span class="element">Fire starter</span>
-          <p>The smoothest general start. Fire is strong into the first Flora-focused gym and helps with early Bug encounters. Its final evolution, Scorvern, is an S-tier pick.</p>
+          <p>The smoothest opening matchup into the first Flora-focused gym. Scorvern later becomes a strong Fire/Electric option, but its 4× Earth weakness needs a safe switch partner.</p>
         </article>
         <article class="starter">
           <span class="starter-tag">Bulky long-term option</span>
@@ -418,6 +421,16 @@
         <a href="/starters/">Full starter guide ↗</a>
       </div>
       <div class="related-guides">Need a direct recommendation? Read <a href="/best-starter/">which Eleons starter is best</a>, or compare all three in the <a href="/starters/">complete starter guide</a>.</div>
+    </section>
+
+    <section class="content-section wrap" id="guides">
+      <div class="section-head"><div><p class="section-kicker">Practical reference</p><h2>Field guides for the <em>next decision.</em></h2></div><p class="section-desc">The tier list is only one part of team building. These guides organize route, capture, evolution and stat information around a specific in-game decision.</p></div>
+      <div class="guide-grid">
+        <article class="guide-card"><span class="guide-label">Catch planning</span><h3>How to catch an Eleon</h3><p>Learn why target health, status and Plate choice matter, then compare attributed low-HP HexaPlate examples for harder captures.</p><a href="/catching/">Read the catching guide →</a></article>
+        <article class="guide-card"><span class="guide-label">Opening route</span><h3>Lush Longtrail field notes</h3><p>Choose a grass patch by target: the hidden area favours Freever, Alice’s patch favours Kindernal, and Oswald’s camp is the best documented Globorite spot.</p><a href="/lush-longtrail/">Plan the first route →</a></article>
+        <article class="guide-card"><span class="guide-label">Progression</span><h3>Evolution paths and items</h3><p>Compare the three starter lines, early route evolutions and the difference between a level trigger and an evolution item.</p><a href="/evolution/">Browse evolution paths →</a></article>
+        <article class="guide-card"><span class="guide-label">Build decisions</span><h3>Stats and Star Points</h3><p>Understand the six battle stats, stat-specific grades, natures and Training Points before investing resources.</p><a href="/stats/">Understand Eleon stats →</a></article>
+      </div>
     </section>
 
     <section class="content-section wrap" id="faq">
@@ -451,7 +464,7 @@
   <span class="footer-brand">ELEONS INDEX</span>
   <span>Eleons and related game marks belong to their respective owners. Roblox is a trademark of Roblox Corporation.</span>
   <span>Independent fan-made guide · Not affiliated with, endorsed by, or sponsored by Eleon Co. or Roblox Corporation.</span>
-  <span><a href="/about/">About &amp; editorial policy</a> · <a href="https://github.com/Rose3333/test_web_code/issues" target="_blank" rel="noopener noreferrer">Corrections / Contact</a> · <a href="/privacy/">Privacy</a></span>
+  <span><a href="/catching/">Catching</a> · <a href="/lush-longtrail/">Lush Longtrail</a> · <a href="/evolution/">Evolution</a> · <a href="/stats/">Stats</a> · <a href="/about/">Editorial policy</a> · <a href="https://github.com/Rose3333/test_web_code/issues" target="_blank" rel="noopener noreferrer">Corrections</a> · <a href="/privacy/">Privacy</a></span>
   <span>© 2026 · Last reviewed December 23, 2026</span>
 </div></footer>
 </body>
