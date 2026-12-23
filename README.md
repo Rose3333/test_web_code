@@ -8,6 +8,10 @@ A static multi-page fan guide for Roblox Eleons. Built with plain HTML, CSS, SVG
 - `starters/index.html` — factual comparison of all three starter lines.
 - `best-starter/index.html` — decision-first recommendation for the best starter by player priority.
 - `privacy/index.html` — privacy notice for the current static site setup.
+- `catching/index.html` — capture workflow and attributed sample catch odds.
+- `lush-longtrail/index.html` — target-to-patch planner, hidden Freever route and route resources.
+- `evolution/index.html` — level-based and item-based evolution reference with uncertainty labels.
+- `stats/index.html` — six stats, Star Point grades, natures and Training Point decisions.
 - `about/index.html` — editorial method, source standards, correction process and conservative IP/asset policy.
 - `robots.txt` and `sitemap.xml` — crawler rules and canonical URL list.
 - `og-image.png` — 1200×630 social sharing image; `og-image.svg` is the editable vector source.
@@ -34,6 +38,12 @@ S/A/B/C/D labels are independent editorial judgments, not copied tier placements
 
 This is a source-based synthesis, not controlled in-house damage testing or PvP win-rate testing. Base-stat values derived by community wikis are labelled as estimates where relevant. Eleons without enough comparable kit data remain unranked; uncertain typings are not inferred from names or appearance.
 
+## Search intent and content ownership
+
+Each public guide answers a different player task: `/` is the independent PvE tier list; `/starters/` is the factual starter comparison; `/best-starter/` answers the low-friction starter-choice question; `/catching/` explains capture decisions; `/lush-longtrail/` is a target-first route planner; `/evolution/` covers level and item requirements; `/stats/` explains individual stat rolls and investment; `/about/` documents methods and source limits; `/privacy/` describes site data handling. Avoid producing near-identical pages for slight keyword variants. Expand a page only when there is additional verified utility.
+
+Do not copy paragraphs, screenshots, distinctive table layouts, artwork or phrasing from other sites. Capture percentages and patch distributions are attributed community snapshots; route prioritization and explanations are original synthesis, not original gameplay measurements. Star Point ranges are attributed reference data; the comparison workflow is original.
+
 ## Update process
 
 Review game changes and well-sourced community testing every 2–3 days during the launch period. Only change tiers when new evidence supports it. For each material update:
@@ -55,6 +65,9 @@ The site uses game and character names in plain text to identify the subject mat
 The site currently has no login, forms, site-configured analytics or advertising pixels. Vercel may process technical request information as described in [its Privacy Notice](https://vercel.com/legal/privacy-notice). The site is an independent fan-made guide and is not affiliated with or endorsed by Eleon Co. or Roblox Corporation. Roblox is a trademark of Roblox Corporation. No advertising, affiliate links, paid placements or sponsorships are currently configured.
 
 ## References
+
+- [BloxInformer Eleons catching, evolution, stats, item and route references](https://bloxinformer.com/wikis/eleons/)
+- [Eleons.wiki catching reference](https://eleons.wiki/catching/)
 
 - [BloxInformer Eleons roster and entries](https://bloxinformer.com/wikis/eleons/eleons/)
 - [BloxInformer Brawlcicle entry](https://bloxinformer.com/wikis/eleons/brawlcicle/)
