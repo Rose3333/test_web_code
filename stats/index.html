@@ -16,10 +16,35 @@ h1{max-width:850px;margin:10px 0 16px;font:400 clamp(40px,7vw,66px)/1 var(--seri
 h2{margin:36px 0 10px;font:400 clamp(27px,4vw,36px)/1.1 var(--serif);letter-spacing:-.03em}h3{margin:0 0 8px;font:400 22px var(--serif)}p,li{color:var(--muted);font-size:13px;line-height:1.85}ul,ol{padding-left:20px}li+li{margin-top:7px}
 .panel,.callout,.card{padding:20px 22px;border:1px solid var(--line);border-radius:15px;background:var(--panel)}.panel{margin:13px 0}.panel p:first-child,.callout p:first-child{margin-top:0}.panel p:last-child,.callout p:last-child{margin-bottom:0}.callout{border-left:2px solid var(--lime);border-radius:0 14px 14px 0;background:rgba(201,243,106,.05)}
 .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}.card{padding:18px}.card h3{margin-bottom:7px}.tag{display:inline-block;padding:5px 9px;border-radius:999px;background:rgba(201,243,106,.1);color:var(--lime);font-size:8px;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.stat-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:17px 0 23px}
+.stat-tile{display:flex;align-items:center;gap:12px;min-height:88px;padding:14px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,rgba(26,37,64,.92),rgba(17,24,43,.82))}
+.stat-code{width:46px;height:46px;flex:0 0 46px;display:grid;place-items:center;border:1px solid rgba(201,243,106,.28);border-radius:13px;background:rgba(201,243,106,.08);color:var(--lime);font-size:11px;font-weight:900;letter-spacing:-.04em}
+.stat-tile:nth-child(2) .stat-code,.stat-tile:nth-child(5) .stat-code{border-color:rgba(145,216,243,.3);background:rgba(145,216,243,.08);color:var(--blue)}
+.stat-tile:nth-child(3) .stat-code,.stat-tile:nth-child(6) .stat-code{border-color:rgba(184,166,255,.3);background:rgba(184,166,255,.08);color:#c7baff}
+.stat-tile h3{margin:0;font:400 17px/1.1 var(--serif)}
+.stat-tile p{margin:4px 0 0;color:var(--quiet);font-size:10px;line-height:1.45}
+.grade-meter{margin:18px 0 22px;padding:17px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(120deg,rgba(26,37,64,.78),rgba(17,24,43,.7))}
+.grade-meter-head{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px;color:var(--quiet);font-size:8px;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.grade-pills{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:6px}
+.grade-pill{display:grid;place-items:center;min-height:38px;border:1px solid var(--line);border-radius:9px;background:rgba(255,255,255,.025);color:var(--muted);font-size:11px;font-weight:900}
+.grade-pill:nth-child(1),.grade-pill:nth-child(2){color:#ff9d9d}
+.grade-pill:nth-child(3),.grade-pill:nth-child(4){color:#ffbd83}
+.grade-pill:nth-child(5),.grade-pill:nth-child(6){color:#c0c9dc}
+.grade-pill:nth-child(7),.grade-pill:nth-child(8){color:#91d8f3}
+.grade-pill:nth-child(9),.grade-pill:nth-child(10){border-color:rgba(201,243,106,.32);background:rgba(201,243,106,.08);color:var(--lime)}
+.modifier-visual{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:13px;margin:18px 0 22px;padding:17px;border:1px solid var(--line);border-radius:15px;background:linear-gradient(120deg,rgba(26,37,64,.8),rgba(17,24,43,.7))}
+.modifier-side{padding:12px;border-radius:12px;background:rgba(255,255,255,.025);text-align:center}
+.modifier-side span,.modifier-neutral span{display:block;color:var(--quiet);font-size:8px;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
+.modifier-side strong{display:block;margin:4px 0;font:400 31px var(--serif)}
+.modifier-side small,.modifier-neutral small{display:block;color:var(--muted);font-size:9px;line-height:1.5}
+.modifier-side.up strong{color:var(--lime)}.modifier-side.down strong{color:#ffadad}
+.modifier-arrow{color:var(--quiet);font-size:9px;font-weight:900;letter-spacing:.12em;text-align:center;text-transform:uppercase}
+.modifier-neutral{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 12px;border-top:1px solid var(--line)}
+.modifier-neutral strong{color:var(--blue);font:400 18px var(--serif)}
 table{width:100%;border-collapse:collapse;margin:17px 0;background:var(--bg2);border:1px solid var(--line);border-radius:13px;overflow:hidden}th,td{padding:12px 13px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;font-size:11px}th{color:var(--lime);font-size:9px;letter-spacing:.1em;text-transform:uppercase}td{color:var(--muted)}tr:last-child td{border-bottom:0}
 .note{padding:14px 16px;border-left:2px solid var(--blue);background:rgba(145,216,243,.05);color:var(--muted);font-size:11px;line-height:1.8}.sources{margin-top:28px;padding-top:18px;border-top:1px solid var(--line);color:var(--quiet);font-size:11px;line-height:1.8}.sources a{color:var(--lime)}
 footer{border-top:1px solid var(--line);padding:22px 0;color:var(--quiet);font-size:10px}footer .wrap{display:flex;gap:14px;flex-wrap:wrap}footer a{color:var(--muted);text-decoration:none}
-@media(max-width:680px){.wrap{width:min(100% - 28px,560px)}nav{gap:9px}nav a{font-size:9px}.cards{grid-template-columns:1fr}main{padding-top:30px}th,td{padding:9px 8px;font-size:10px}}
+@media(max-width:680px){.wrap{width:min(100% - 28px,560px)}nav{gap:9px}nav a{font-size:9px}.cards{grid-template-columns:1fr}.stat-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.stat-tile{padding:11px;gap:9px}.stat-code{width:39px;height:39px;flex-basis:39px;font-size:9px}.stat-tile h3{font-size:15px}.grade-pills{grid-template-columns:repeat(5,minmax(0,1fr))}.modifier-visual{gap:7px;padding:11px}.modifier-side{padding:10px 5px}.modifier-side strong{font-size:26px}.modifier-arrow{font-size:7px}main{padding-top:30px}th,td{padding:9px 8px;font-size:10px}}
 </style></head><body>
 <header><div class="wrap header-inner"><a class="brand" href="/"><b>E</b> Eleons Tier List</a><nav aria-label="Main navigation"><a href="/">Tier List</a><a href="/starters/">Starters</a><a href="/catching/">Catching</a><a href="/lush-longtrail/">Route 1</a><a href="/evolution/">Evolution</a><a href="/stats/">Stats</a><a href="/about/">About</a></nav></div></header>
 <main class="wrap">
@@ -31,6 +56,14 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--quiet);font-s
 
 <h2>The six battle stats in Eleons</h2>
 <p>Every Eleon has six battle stats. They describe different parts of its performance, and the best stat spread depends on what the creature is expected to do. A fast support Eleon, a physical attacker and a defensive switch-in should not be evaluated by the same single number.</p>
+<div class="stat-grid" aria-label="Visual guide to the six battle stats">
+<article class="stat-tile"><span class="stat-code">HP</span><div><h3>Health</h3><p>Staying power</p></div></article>
+<article class="stat-tile"><span class="stat-code">ATK</span><div><h3>Attack</h3><p>Physical skill damage</p></div></article>
+<article class="stat-tile"><span class="stat-code">DEF</span><div><h3>Defense</h3><p>Physical damage resistance</p></div></article>
+<article class="stat-tile"><span class="stat-code">MATK</span><div><h3>Magic Attack</h3><p>Magical skill damage</p></div></article>
+<article class="stat-tile"><span class="stat-code">MDEF</span><div><h3>Magic Defense</h3><p>Magical damage resistance</p></div></article>
+<article class="stat-tile"><span class="stat-code">SPD</span><div><h3>Speed</h3><p>Turn order</p></div></article>
+</div>
 <table><thead><tr><th>Stat</th><th>What it affects</th><th>When to prioritize it</th></tr></thead><tbody>
 <tr><td>HP</td><td>How much damage the Eleon can take before it faints.</td><td>Useful for nearly every role, especially when the creature must stay on the field.</td></tr>
 <tr><td>Attack</td><td>Damage dealt by Physical skills.</td><td>Important when the main damage moves are classified as Physical.</td></tr>
@@ -44,6 +77,10 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--quiet);font-s
 <h2>Eleons Star Points: what the grades really mean</h2>
 <p>Star Points (often shortened to SP) represent an individual Eleon's natural potential in each of its six stats. The public community reference describes a range from 1 to 31 Star Points for each stat. The game displays the value as a letter grade, from F at the low end to S at the maximum. The grade beside Attack, for example, is the Star Point grade for Attack; it is not a direct label for the creature's current Attack number.</p>
 <p>Each stat has its own roll. One Eleon can have a high Speed grade and a low Defense grade, while another member of the same species can have a very different spread. This is why two creatures with the same species and level can show different numeric stats. Their Star Points, natures and Training Point investments may not match.</p>
+<div class="grade-meter" aria-label="Star Point grade progression from F, the lowest range, to S, the highest">
+<div class="grade-meter-head"><span>Lower potential</span><span>Higher potential</span></div>
+<div class="grade-pills"><span class="grade-pill">F</span><span class="grade-pill">E</span><span class="grade-pill">D</span><span class="grade-pill">C</span><span class="grade-pill">C+</span><span class="grade-pill">B</span><span class="grade-pill">B+</span><span class="grade-pill">A</span><span class="grade-pill">A+</span><span class="grade-pill">S</span></div>
+</div>
 <table><thead><tr><th>Grade</th><th>Star Points</th><th>Grade</th><th>Star Points</th></tr></thead><tbody>
 <tr><td>S</td><td>31</td><td>C</td><td>14–16</td></tr><tr><td>A+</td><td>30</td><td>D</td><td>10–13</td></tr><tr><td>A</td><td>28–29</td><td>E</td><td>5–9</td></tr><tr><td>B+</td><td>25–27</td><td>F</td><td>1–4</td></tr><tr><td>B</td><td>21–24</td><td></td><td></td></tr><tr><td>C+</td><td>17–20</td><td></td><td></td></tr>
 </tbody></table>
@@ -64,6 +101,12 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--quiet);font-s
 <div class="cards">
 <article class="card"><span class="tag">Nature</span><h3>A percentage trade-off</h3><p>Most natures raise one non-HP stat by 10% and lower another non-HP stat by 10%. Five listed natures are neutral and do not change stats.</p></article>
 <article class="card"><span class="tag">Training Points</span><h3>A chosen investment</h3><p>TP are assigned to a selected stat at the TP Station in the Myara lobby. The public reference describes a gold-cube cost for each point.</p></article>
+</div>
+<div class="modifier-visual" aria-label="Typical non-neutral nature modifier">
+<div class="modifier-side up"><span>Raised stat</span><strong>+10%</strong><small>One selected non-HP stat</small></div>
+<div class="modifier-arrow">Nature<br>trade-off</div>
+<div class="modifier-side down"><span>Lowered stat</span><strong>−10%</strong><small>A different non-HP stat</small></div>
+<div class="modifier-neutral"><span>Neutral nature</span><strong>0% / 0%</strong><small>No stat modifier</small></div>
 </div>
 <p>According to the published community reference, no nature changes HP. For the other five stats, the nature's raised stat receives a 10% bonus and the lowered stat receives a 10% penalty; a neutral nature applies neither. A nature is not necessarily permanent: the reference says players can change it with a matching Shake made at a level 3 Crafting Bench. Each Shake costs 250 gold cubes plus two listed materials, and the named Shake sets its corresponding nature. That trade-off means the best nature depends on the role. A damage-focused specimen may benefit from a bonus to the stat used by its main attacks. A defensive specimen may prefer a bonus to Defense or Magic Defense. A Speed bonus can matter to a creature whose plan depends on acting before its opponent.</p>
 <p>Training Points let you reinforce a stat after deciding that the individual is worth keeping. The reference reports a maximum of 28 TP for each stat and a price of 625 gold cubes per point. Filling one stat to 28 points would therefore cost 17,500 gold cubes at that stated price. The total cap across all six stats is not confirmed in that reference, so do not assume that you can spend 28 in every stat. Check the TP station for the current available amount and total cost before confirming an investment.</p>
