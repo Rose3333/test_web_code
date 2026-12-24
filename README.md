@@ -1,4 +1,4 @@
-# Eleons Index
+# Eleons Tier List
 
 A static multi-page fan guide for Roblox Eleons. Built with plain HTML, CSS, SVG/PNG assets and XML files. No build step, package manager, backend, login or database is required.
 
@@ -21,7 +21,7 @@ A static multi-page fan guide for Roblox Eleons. Built with plain HTML, CSS, SVG
 
 Connect this GitHub repository to Vercel and use the `main` branch. No framework preset or build command is required; publish the repository root.
 
-The current canonical base URL is `https://testwebcode.vercel.app`. After a custom domain is purchased and assigned as the Vercel primary domain, update canonical URLs, social URLs, `robots.txt` and `sitemap.xml` to that hostname. Configure the www hostname as a redirect to the canonical hostname.
+The current canonical base URL is `https://eleontierlist.com`. After a custom domain is purchased and assigned as the Vercel primary domain, update canonical URLs, social URLs, `robots.txt` and `sitemap.xml` to that hostname. Configure the www hostname as a redirect to the canonical hostname.
 
 ## Editorial method
 
