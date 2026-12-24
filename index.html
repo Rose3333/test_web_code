@@ -81,7 +81,9 @@
     .field-step p { margin: 5px 0 0; color: var(--muted); font-size: 10px; line-height: 1.55; }
     .field-step a { color: inherit; text-decoration: none; }
     .field-step a:hover strong { color: var(--lime); }
-    .hero-art { display: grid; position: relative; min-height: 318px; overflow: hidden; place-items: center; border: 1px solid var(--line); border-radius: 27px; background: radial-gradient(circle at 50% 44%, rgba(201,243,106,.15), transparent 37%), linear-gradient(145deg,#1e2944,#10182d 70%); }
+    .hero-art { display: block; position: relative; min-height: 318px; overflow: hidden; border: 1px solid var(--line); border-radius: 27px; background: #10182d; box-shadow: 0 20px 70px rgba(0,0,0,.25); }
+    .hero-art::before,.hero-art::after { display:none; }
+    .hero-image { display:block; width:100%; height:100%; min-height:318px; object-fit:cover; object-position:center; }
     .hero-art::before, .hero-art::after { content: ""; position: absolute; width: 230px; height: 290px; border: 1px solid rgba(201,243,106,.34); border-radius: 50%; transform: rotate(39deg); }
     .hero-art::after { width: 300px; height: 210px; border-color: rgba(184,166,255,.25); transform: rotate(-31deg); }
     .orbit-dot { position: absolute; width: 13px; height: 13px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 28px rgba(201,243,106,.8); }
@@ -223,6 +225,7 @@
     "@type": "WebPage",
     "name": "Eleons Tier List — Independent PvE Rankings",
     "description": "An independent, provisional Eleons PvE guide based on publicly documented types, skills, passives and matchups.",
+    "image": "https://eleontierlist.com/images/eleons-tier-list-hero.svg",
     "datePublished": "2026-12-23",
     "dateModified": "2026-12-24",
     "inLanguage": "en",
@@ -261,9 +264,14 @@
         </div>
         <p class="hero-note">Independent fan-made guide · PvE focus · Not affiliated with or endorsed by Eleon Co. or Roblox</p>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <span class="orbit-dot one"></span><span class="orbit-dot two"></span>
-        <div class="emblem">E<small>FIELD GUIDE</small></div>
+      <div class="hero-art">
+        <img class="hero-image"
+          src="/images/eleons-tier-list-hero.svg"
+          srcset="/images/eleons-tier-list-hero-640.svg 640w, /images/eleons-tier-list-hero-960.svg 960w, /images/eleons-tier-list-hero.svg 1200w"
+          sizes="(max-width: 650px) calc(100vw - 28px), min(40vw, 480px)"
+          width="1200" height="675"
+          alt="Original fantasy illustration of fire, frost and flora elemental emblems above a glowing arena"
+          loading="eager" fetchpriority="high" decoding="async">
         <span class="art-caption">CATCH · TRAIN · EVOLVE</span>
       </div>
     </section>
