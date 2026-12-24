@@ -83,6 +83,11 @@
     .hero-art { display: grid; position: relative; min-height: 318px; overflow: hidden; place-items: center; border: 1px solid var(--line); border-radius: 27px; background: radial-gradient(circle at 50% 44%, rgba(201,243,106,.15), transparent 37%), linear-gradient(145deg,#1e2944,#10182d 70%); }
     .hero-art::before, .hero-art::after { content: ""; position: absolute; width: 230px; height: 290px; border: 1px solid rgba(201,243,106,.34); border-radius: 50%; transform: rotate(39deg); }
     .hero-art::after { width: 300px; height: 210px; border-color: rgba(184,166,255,.25); transform: rotate(-31deg); }
+    .hero-art-media { display: block; background: #10182d; }
+    .hero-art-media::before, .hero-art-media::after { display: none; }
+    .hero-image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; }
+    .art-credit { position: absolute; left: 13px; bottom: 13px; z-index: 3; padding: 8px 10px; border: 1px solid rgba(255,255,255,.18); border-radius: 999px; background: rgba(11,16,32,.82); color: #f2f5fb; font-size: 9px; font-weight: 800; text-decoration: none; backdrop-filter: blur(8px); }
+    .art-credit:hover { color: var(--lime); border-color: rgba(201,243,106,.5); }
     .orbit-dot { position: absolute; width: 13px; height: 13px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 28px rgba(201,243,106,.8); }
     .orbit-dot.one { top: 51px; left: 24%; }
     .orbit-dot.two { right: 18%; bottom: 68px; width: 8px; height: 8px; background: var(--violet); box-shadow: 0 0 24px rgba(184,166,255,.8); }
@@ -258,10 +263,9 @@
         </div>
         <p class="hero-note">Independent fan-made guide · PvE focus · Not affiliated with or endorsed by Eleon Co. or Roblox</p>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <span class="orbit-dot one"></span><span class="orbit-dot two"></span>
-        <div class="emblem">E<small>FIELD GUIDE</small></div>
-        <span class="art-caption">CATCH · TRAIN · EVOLVE</span>
+      <div class="hero-art hero-art-media">
+        <img class="hero-image" src="https://pbs.twimg.com/media/G7ihpp7XcAAFt1I.jpg" alt="Official Eleons Adventures starter reveal artwork showing two Eleons and the game logo" loading="lazy" decoding="async">
+        <a class="art-credit" href="https://x.com/EleonsOnline/status/1997524740618248616" target="_blank" rel="noopener noreferrer">Official artwork · @EleonsOnline ↗</a>
       </div>
     </section>
 
