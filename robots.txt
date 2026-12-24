@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://testwebcode.vercel.app/sitemap.xml
+Sitemap: https://eleontierlist.com/sitemap.xml
