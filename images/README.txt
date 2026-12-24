@@ -1,12 +1,12 @@
 Eleons Tier List — Hero WebP assets
 
-All three images are original site artwork converted from the generated English-free illustration. The artwork contains no lettering or Chinese characters.
+Status: uploaded and connected to the homepage.
 
-Upload the files inside the images/ folder to the repository at /images/:
-- eleons-tier-list-hero-640.webp — 640 x 360
-- eleons-tier-list-hero-960.webp — 960 x 540
-- eleons-tier-list-hero.webp — 1200 x 675 (quality 80)
+Canonical paths:
+- /images/eleons-tier-list-hero-640.webp — 640 x 360, 24,008 bytes
+- /images/eleons-tier-list-hero-960.webp — 960 x 540, 43,456 bytes
+- /images/eleons-tier-list-hero.webp — 1200 x 675, 58,098 bytes, WebP quality 80
 
-After the files are uploaded, replace the homepage hero image element and structured-data image URL with the contents of HOMEPAGE-HERO-SNIPPET.html.
+The homepage now uses these self-hosted files through a responsive srcset. The 1200 x 675 hero is eagerly loaded with high fetch priority and matching width/height attributes. The preload uses the same responsive candidates and sizes.
 
-The current repository homepage still references the self-hosted SVG versions until these binary files are committed. Do not change the HTML before uploading the WebP files, or the hero image will break.
+The hero artwork contains no embedded lettering. Supporting site infographics and all labels added in this update use English only. These are original site illustrations, not official Eleons character artwork.
