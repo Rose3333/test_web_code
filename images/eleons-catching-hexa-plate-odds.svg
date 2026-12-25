@@ -1,7 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
-<title id="title">Eleons HexaPlate Catch Odds Examples</title><desc id="desc">Published HexaPlate reference chances for seven Eleons below one-quarter health, plotted in six bars because Excalibear and Scorvern share the same 8 percent value.</desc>
-<rect width="1200" height="675" rx="28" fill="#0b1020"/><text x="70" y="92" fill="#c9f36a" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="4">ELEONS CATCHING GUIDE</text><text x="70" y="150" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="42" font-weight="700">HexaPlate odds at low HP</text><text x="70" y="190" fill="#a3aec5" font-family="Arial,sans-serif" font-size="20">Published examples · Target below 25% HP · Reference values, not guarantees</text>
-<g font-family="Arial,sans-serif" font-size="22" fill="#f2f5fb"><text x="75" y="275">Freever</text><text x="75" y="345">Magnatlas</text><text x="75" y="415">Accoldt</text><text x="75" y="485">Brawlcicle</text><text x="75" y="555">Floruxie</text><text x="75" y="625">Excalibear / Scorvern</text></g>
-<g fill="#202c47"><rect x="330" y="245" width="650" height="34" rx="17"/><rect x="330" y="315" width="650" height="34" rx="17"/><rect x="330" y="385" width="650" height="34" rx="17"/><rect x="330" y="455" width="650" height="34" rx="17"/><rect x="330" y="525" width="650" height="34" rx="17"/><rect x="330" y="595" width="650" height="34" rx="17"/></g>
-<g fill="#c9f36a"><rect x="330" y="245" width="306" height="34" rx="17"/><rect x="330" y="315" width="215" height="34" rx="17"/><rect x="330" y="385" width="91" height="34" rx="17"/><rect x="330" y="455" width="59" height="34" rx="17"/><rect x="330" y="525" width="52" height="34" rx="17"/><rect x="330" y="595" width="52" height="34" rx="17"/></g>
-<g font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#f2f5fb"><text x="1010" y="272">47%</text><text x="1010" y="342">33%</text><text x="1010" y="412">14%</text><text x="1010" y="482">9%</text><text x="1010" y="552">8%</text><text x="1010" y="622">8%</text></g></svg>
+<title id="title">How to use the live Eleons catch chance</title>
+<desc id="desc">An original three-step guide: check the live battle catch percentage, enter it into the calculator, and review the estimated cumulative probability for repeated throws.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#172542"/><stop offset="1" stop-color="#10182c"/></linearGradient></defs>
+<rect width="1200" height="675" rx="28" fill="#0b1020"/>
+<text x="64" y="78" fill="#c9f36a" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="4">ELEONS CATCHING GUIDE</text>
+<text x="64" y="140" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="42" font-weight="700">Use the live catch chance</text>
+<text x="64" y="181" fill="#a3aec5" font-family="Arial,sans-serif" font-size="19">Check the current battle value. Do not rely on a copied species-rate list.</text>
+<g>
+<rect x="64" y="250" width="320" height="270" rx="22" fill="url(#bg)" stroke="#c9f36a" stroke-opacity=".45"/>
+<circle cx="112" cy="302" r="25" fill="#c9f36a" fill-opacity=".16" stroke="#c9f36a"/>
+<text x="112" y="310" fill="#c9f36a" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle">1</text>
+<text x="96" y="370" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="25" font-weight="700">Check the game</text>
+<text x="96" y="414" fill="#a3aec5" font-family="Arial,sans-serif" font-size="17">Read the percentage shown</text>
+<text x="96" y="442" fill="#a3aec5" font-family="Arial,sans-serif" font-size="17">in the current Catch panel.</text>
+</g>
+<path d="M405 385 H455 M440 370 L455 385 L440 400" stroke="#c9f36a" stroke-width="3" fill="none"/>
+<g>
+<rect x="466" y="250" width="268" height="270" rx="22" fill="url(#bg)" stroke="#91d8f3" stroke-opacity=".45"/>
+<circle cx="514" cy="302" r="25" fill="#91d8f3" fill-opacity=".16" stroke="#91d8f3"/>
+<text x="514" y="310" fill="#91d8f3" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle">2</text>
+<text x="498" y="370" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="25" font-weight="700">Enter the rate</text>
+<text x="498" y="414" fill="#a3aec5" font-family="Arial,sans-serif" font-size="17">Type the live percentage</text>
+<text x="498" y="442" fill="#a3aec5" font-family="Arial,sans-serif" font-size="17">into the original calculator.</text>
+</g>
+<path d="M755 385 H805 M790 370 L805 385 L790 400" stroke="#c9f36a" stroke-width="3" fill="none"/>
+<g>
+<rect x="816" y="250" width="320" height="270" rx="22" fill="url(#bg)" stroke="#b8a6ff" stroke-opacity=".45"/>
+<circle cx="864" cy="302" r="25" fill="#b8a6ff" fill-opacity=".16" stroke="#b8a6ff"/>
+<text x="864" y="310" fill="#b8a6ff" font-family="Arial,sans-serif" font-size="22" font-weight="700" text-anchor="middle">3</text>
+<text x="848" y="370" fill="#f2f5fb" font-family="Arial,sans-serif" font-size="25" font-weight="700">Plan attempts</text>
+<text x="848" y="414" fill="#a3aec5" font-family="Arial,sans-serif" font-size="17">Review the modelled chance</text>
+<text x="848" y="442" fill="#a3aec5" font-family="Arial,sans-serif" font-size="17">across repeated throws.</text>
+</g>
+<text x="64" y="592" fill="#74819d" font-family="Arial,sans-serif" font-size="14">Original site infographic · Probability estimates assume a constant independent chance per throw.</text>
+</svg>
