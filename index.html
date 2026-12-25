@@ -219,7 +219,9 @@
       html { scroll-behavior: auto; }
       *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
     }
-  </style>
+  
+.guide-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:11px;margin:21px 0 0}.guide-card{display:block;padding:17px;border:1px solid var(--line);border-radius:14px;background:rgba(21,30,52,.55);text-decoration:none;transition:border-color .2s ease,transform .2s ease}.guide-card:hover{border-color:rgba(201,243,106,.5);transform:translateY(-2px)}.guide-card strong{display:block;color:var(--ink);font:400 19px var(--serif)}.guide-card span{display:block;margin-top:6px;color:var(--muted);font-size:10px;line-height:1.65}
+</style>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -494,7 +496,21 @@
       <div class="related-guides">Need a direct recommendation? Read <a href="/best-starter/">which Eleons starter is best</a>, or compare all three in the <a href="/starters/">complete starter guide</a>.</div>
     </section>
 
-    <section class="content-section wrap" id="faq">
+    <section class="content-section wrap" id="field-guides">
+  <p class="section-kicker">REFERENCE LIBRARY</p>
+  <div class="section-head">
+    <div><h2>Explore the <em>field guide.</em></h2></div>
+    <p class="section-desc">Use focused reference pages for battle matchups, evolution planning, route progression and selected skill mechanics. Unconfirmed data is labelled rather than guessed.</p>
+  </div>
+  <div class="guide-links">
+    <a class="guide-card" href="/type-chart/"><strong>Type Chart</strong><span>Damage multipliers, high-agreement examples and unresolved matchups.</span></a>
+    <a class="guide-card" href="/evolutions/"><strong>Evolutions</strong><span>Starter paths, level milestones, item triggers and safe checks.</span></a>
+    <a class="guide-card" href="/locations/"><strong>Locations</strong><span>Route sequence, towns, hidden areas and patch-level encounter checks.</span></a>
+    <a class="guide-card" href="/skills/"><strong>Skills</strong><span>Selected move effects, power, accuracy, uses and battle roles.</span></a>
+  </div>
+</section>
+
+<section class="content-section wrap" id="faq">
       <div class="section-head">
         <div><p class="section-kicker">Quick answers</p><h2>Eleons tier list <em>FAQ</em></h2></div>
         <p class="section-desc">Quick answers about ranking scope, the strongest current choices and how provisional placements are updated.</p>
@@ -525,7 +541,7 @@
   <span class="footer-brand">Eleons Tier List</span>
   <span>Eleons and related game marks belong to their respective owners. Roblox is a trademark of Roblox Corporation.</span>
   <span>Independent fan-made guide · Not affiliated with, endorsed by, or sponsored by Eleon Co. or Roblox Corporation.</span>
-  <span><a href="/catching/">Catching</a> · <a href="/lush-longtrail/">Lush Longtrail</a> · <a href="/evolution/">Evolution</a> · <a href="/stats/">Stats</a> · <a href="/about/">Editorial policy</a> · <a href="https://github.com/Rose3333/test_web_code/issues" target="_blank" rel="noopener noreferrer">Corrections</a> · <a href="/privacy/">Privacy</a></span>
+  <span><a href="/catching/">Catching</a> · <a href="/lush-longtrail/">Lush Longtrail</a> · <a href="/type-chart/">Type Chart</a> · <a href="/evolutions/">Evolutions</a> · <a href="/locations/">Locations</a> · <a href="/skills/">Skills</a> · <a href="/stats/">Stats</a> · <a href="/about/">Editorial policy</a> · <a href="https://github.com/Rose3333/test_web_code/issues" target="_blank" rel="noopener noreferrer">Corrections</a> · <a href="/privacy/">Privacy</a></span>
   <span>© 2026 · Last reviewed December 25, 2026</span>
 </div></footer>
 <script>
