@@ -10,7 +10,11 @@ A static multi-page fan guide for Roblox Eleons. Built with plain HTML, CSS, SVG
 - `privacy/index.html` — privacy notice for the current static site setup.
 - `catching/index.html` — capture workflow and a player-entered live-rate probability calculator.
 - `lush-longtrail/index.html` — target-to-patch planner, hidden Freever route and route resources.
-- `evolution/index.html` — level-based and item-based evolution reference with uncertainty labels.
+- `evolutions/index.html` — selected evolution paths, level/item triggers and uncertainty labels; `/evolution/` permanently redirects here.
+- `type-chart/index.html` — high-agreement type matchup examples and clearly marked unresolved cells.
+- `locations/index.html` — early route and hidden-area index without copied patch-level spawn tables.
+- `skills/index.html` — a searchable, curated sample of skills with practical effect notes, not a complete move export.
+- `vercel.json` — permanent redirect from the former singular evolution URL.
 - `stats/index.html` — six stats, Star Point grades, natures, Training Point decisions and a player-entered stat comparison tool.
 - `about/index.html` — full tier rubric, source confidence, 18-entry remaining research queue, ranking sources, correction process and IP/asset policy.
 - `robots.txt` and `sitemap.xml` — crawler rules and canonical URL list.
@@ -40,7 +44,7 @@ This is a source-based synthesis, not controlled in-house damage testing or PvP 
 
 ## Search intent and content ownership
 
-Each public guide answers a different player task: `/` is the independent PvE tier list; `/starters/` is the factual starter comparison; `/best-starter/` answers the low-friction starter-choice question; `/catching/` explains capture decisions; `/lush-longtrail/` is a target-first route planner; `/evolution/` covers level and item requirements; `/stats/` explains individual stat rolls and investment; `/about/` documents methods and source limits; `/privacy/` describes site data handling. Avoid producing near-identical pages for slight keyword variants. Expand a page only when there is additional verified utility.
+Each public guide answers a different player task: `/` is the independent PvE tier list; `/starters/` is the factual starter comparison; `/best-starter/` answers the low-friction starter-choice question; `/catching/` explains capture decisions; `/lush-longtrail/` is a target-first route planner; `/evolutions/` covers selected level and item requirements (the former `/evolution/` URL permanently redirects); `/type-chart/` explains battle multipliers and only the cross-source matchup examples that currently agree; `/locations/` maps early routes, towns and hidden areas without copying full spawn distributions; `/skills/` is a searchable curated sample rather than a full third-party move export; `/stats/` explains individual stat rolls and investment; `/about/` documents methods and source limits; `/privacy/` describes site data handling. Avoid producing near-identical pages for slight keyword variants. Expand a page only when there is additional verified utility.
 
 Do not copy paragraphs, screenshots, distinctive table layouts, artwork, bulk database selections or phrasing from other sites. The catching calculator accepts the live percentage entered by the player; the stat comparison tool accepts values entered by the player from the game. Both tools use original code and do not ship a preloaded third-party species dataset. Individual game facts are linked to public references and are labelled as community-referenced or estimated when not independently confirmed. Calculations are our own explanations, not developer-published game formulas unless explicitly stated otherwise.
 
