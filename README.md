@@ -25,6 +25,10 @@ A static multi-page fan guide for Roblox Eleons. Built with plain HTML, CSS, SVG
 - `og-image.png` — 1200×630 social sharing image; `og-image.svg` is the editable vector source.
 - `favicon.svg` — site icon.
 
+## Live player guide
+
+For players looking up practical capture steps, the [Eleons catching guide](https://eleontierlist.com/catching/) explains the capture workflow, Plate choices, HP considerations, and a calculator that models repeated throws from a catch chance entered by the player.
+
 ## Hosting
 
 Connect this GitHub repository to Vercel and use the `main` branch. No framework preset or build command is required; publish the repository root.
