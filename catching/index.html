@@ -76,45 +76,45 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--quiet);font-s
 
 <script>
 (function(){
-  const target = document.getElementById('hexaTarget');
-  const throwsInput = document.getElementById('hexaThrows');
-  const one = document.getElementById('oneThrowChance');
-  const multi = document.getElementById('multiThrowChance');
-  const countLabel = document.getElementById('throwCountLabel');
-  const expected = document.getElementById('expectedThrows');
-  const ninety = document.getElementById('ninetyThrows');
-  const explanation = document.getElementById('oddsExplanation');
-  const search = document.getElementById('oddsSearch');
-  const tableRows = Array.from(document.querySelectorAll('#oddsTable tbody tr'));
-  const count = document.getElementById('oddsCount');
+  const rateInput = document.getElementById("catchRateInput");
+  const attemptsInput = document.getElementById("catchAttempts");
+  const one = document.getElementById("oneThrowChance");
+  const multi = document.getElementById("multiThrowChance");
+  const countLabel = document.getElementById("throwCountLabel");
+  const expected = document.getElementById("expectedThrows");
+  const ninety = document.getElementById("ninetyThrows");
+  const explanation = document.getElementById("oddsExplanation");
+
   function updateCalculator(){
-    const p = Math.max(0.0001, Math.min(0.9999, Number(target.value)/100));
-    const n = Math.max(1, Math.min(100, Math.floor(Number(throwsInput.value) || 1)));
-    throwsInput.value = String(n);
-    const cumulative = 1 - Math.pow(1-p,n);
-    const required = Math.ceil(Math.log(0.1)/Math.log(1-p));
-    one.textContent = (p*100).toFixed(0) + '%';
-    multi.textContent = (cumulative*100).toFixed(1) + '%';
-    countLabel.textContent = String(n);
-    expected.textContent = (1/p).toFixed(1);
-    ninety.textContent = String(required);
-    explanation.textContent = 'At ' + (p*100).toFixed(0) + '% per independent throw, ' + n + ' attempts give an estimated ' + (cumulative*100).toFixed(1) + '% chance of at least one capture.';
+    const rawRate = rateInput.value.trim();
+    const rate = Number(rawRate);
+    const attempts = Math.max(1, Math.min(100, Math.floor(Number(attemptsInput.value) || 1)));
+    attemptsInput.value = String(attempts);
+    countLabel.textContent = String(attempts);
+
+    if(rawRate === "" || !Number.isFinite(rate) || rate <= 0 || rate >= 100){
+      one.textContent = "—";
+      multi.textContent = "—";
+      expected.textContent = "—";
+      ninety.textContent = "—";
+      explanation.textContent = "Enter a percentage greater than 0 and less than 100 from the current in-game Catch panel.";
+      return;
+    }
+
+    const p = rate / 100;
+    const cumulative = 1 - Math.pow(1-p, attempts);
+    const expectedAttempts = 1 / p;
+    const attemptsForNinety = Math.ceil(Math.log(0.1) / Math.log(1-p));
+    one.textContent = rate.toFixed(2).replace(/\.00$/,"") + "%";
+    multi.textContent = (cumulative*100).toFixed(1) + "%";
+    expected.textContent = expectedAttempts.toFixed(1);
+    ninety.textContent = String(attemptsForNinety);
+    explanation.textContent = "At " + rate + "% per independent throw, " + attempts + " attempts give an estimated " + (cumulative*100).toFixed(1) + "% chance of at least one capture, assuming the displayed rate stays constant.";
   }
-  function filterRows(){
-    const term = search.value.trim().toLowerCase();
-    let shown = 0;
-    tableRows.forEach(function(row){
-      const match = row.dataset.name.includes(term);
-      row.hidden = !match;
-      if(match) shown++;
-    });
-    count.textContent = 'Showing ' + shown + ' of ' + tableRows.length + ' entries';
-  }
-  target.addEventListener('change',updateCalculator);
-  throwsInput.addEventListener('input',updateCalculator);
-  search.addEventListener('input',filterRows);
+
+  rateInput.addEventListener("input", updateCalculator);
+  attemptsInput.addEventListener("input", updateCalculator);
   updateCalculator();
-  filterRows();
 })();
 </script>
 </body></html>
