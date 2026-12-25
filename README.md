@@ -8,10 +8,10 @@ A static multi-page fan guide for Roblox Eleons. Built with plain HTML, CSS, SVG
 - `starters/index.html` — factual comparison of all three starter lines.
 - `best-starter/index.html` — decision-first recommendation for the best starter by player priority.
 - `privacy/index.html` — privacy notice for the current static site setup.
-- `catching/index.html` — capture workflow and attributed sample catch odds.
+- `catching/index.html` — capture workflow and a player-entered live-rate probability calculator.
 - `lush-longtrail/index.html` — target-to-patch planner, hidden Freever route and route resources.
 - `evolution/index.html` — level-based and item-based evolution reference with uncertainty labels.
-- `stats/index.html` — six stats, Star Point grades, natures and Training Point decisions.
+- `stats/index.html` — six stats, Star Point grades, natures, Training Point decisions and a player-entered stat comparison tool.
 - `about/index.html` — full tier rubric, source confidence, 18-entry remaining research queue, ranking sources, correction process and IP/asset policy.
 - `robots.txt` and `sitemap.xml` — crawler rules and canonical URL list.
 - `og-image.png` — 1200×630 social sharing image; `og-image.svg` is the editable vector source.
@@ -42,7 +42,7 @@ This is a source-based synthesis, not controlled in-house damage testing or PvP 
 
 Each public guide answers a different player task: `/` is the independent PvE tier list; `/starters/` is the factual starter comparison; `/best-starter/` answers the low-friction starter-choice question; `/catching/` explains capture decisions; `/lush-longtrail/` is a target-first route planner; `/evolution/` covers level and item requirements; `/stats/` explains individual stat rolls and investment; `/about/` documents methods and source limits; `/privacy/` describes site data handling. Avoid producing near-identical pages for slight keyword variants. Expand a page only when there is additional verified utility.
 
-Do not copy paragraphs, screenshots, distinctive table layouts, artwork or phrasing from other sites. Capture percentages and patch distributions are attributed community snapshots; route prioritization and explanations are original synthesis, not original gameplay measurements. The expected-throws column is our 1 ÷ probability calculation under a fixed-odds assumption. Star Point ranges are attributed reference data; the comparison workflow is original.
+Do not copy paragraphs, screenshots, distinctive table layouts, artwork, bulk database selections or phrasing from other sites. The catching calculator accepts the live percentage entered by the player; the stat comparison tool accepts values entered by the player from the game. Both tools use original code and do not ship a preloaded third-party species dataset. Individual game facts are linked to public references and are labelled as community-referenced or estimated when not independently confirmed. Calculations are our own explanations, not developer-published game formulas unless explicitly stated otherwise.
 
 ## Update process
 
@@ -58,7 +58,7 @@ Current content was last reviewed December 23, 2026. The list contains 21 provis
 
 ## Content rights and affiliation
 
-The site uses game and character names in plain text to identify the subject matter. The current favicon and social-sharing graphic are original typography/shape designs; the pages do not embed Roblox logos, game screenshots, character artwork, avatars, game UI, audio, video or extracted game files. Do not add third-party game or wiki assets unless the relevant rights holder or licence expressly permits the exact use. Giving credit or linking to a source is not, by itself, permission to reproduce its images or text. Do not imply official affiliation or endorsement. See `about/index.html` for the full editorial and asset-use policy.
+The site uses game and character names in plain text to identify the subject matter. The current favicon and social-sharing graphic are original typography/shape designs; the pages do not embed Roblox logos, game screenshots, character artwork, avatars, game UI, audio, video or extracted game files. Do not add third-party game or wiki assets unless the relevant rights holder or licence expressly permits the exact use. Do not scrape, mirror, bulk export or republish another publisher's curated database or distinctive selection and arrangement. Giving credit or linking to a source is not, by itself, permission to reproduce its images, text or database compilation. Do not imply official affiliation or endorsement. See `about/index.html` for the full editorial and asset-use policy.
 
 ## Privacy and affiliation
 
