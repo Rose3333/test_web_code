@@ -27,7 +27,7 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--quiet);font-s
 <div class="crumb"><a href="/">Home</a> / Skills</div>
 <p class="updated">Last researched: December 25, 2026 · Curated skill reference</p>
 <h1>Eleons skills: <em>move roles and effects.</em></h1>
-<p class="lead">Skills decide how an Eleon deals damage, changes the field, supports an ally or disrupts an opponent. This page is a small, cross-referenced selection of moves with clear tactical effects—not a bulk copy of a third-party move database.</p>
+<p class="lead">Skills decide how an Eleon deals damage, changes the field, supports an ally or disrupts an opponent. This page is a small, cross-referenced selection of eight moves with distinct tactical effects—not a bulk copy of a third-party move database.</p>
 <div class="callout"><p><strong>Current reference scope:</strong> the examples below are community-documented and cross-checked where possible. Values may change. Confirm the move's current type, accuracy, uses and description in your own game before building a team around it.</p></div>
 
 <h2>How skills work</h2>
@@ -41,14 +41,17 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--quiet);font-s
 <div class="panel">
  <label for="skillSearch" style="display:block;color:var(--ink);font-size:11px;font-weight:800;margin-bottom:8px">Filter by skill name, type, kind or effect</label>
  <input id="skillSearch" type="search" placeholder="Try “Caltrops”, “Fire” or “Status”" style="width:100%;min-height:43px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg2);color:var(--ink);font:inherit">
- <p id="skillCount" class="note" role="status" aria-live="polite">Showing 4 selected skills. This is a curated sample, not the complete game's skill list.</p>
+ <p id="skillCount" class="note" role="status" aria-live="polite">Showing 8 selected skills. This is a curated sample, not the complete game's skill list.</p>
 </div>
 <table id="skillTable"><thead><tr><th>Skill</th><th>Type / kind</th><th>Power</th><th>Accuracy</th><th>Uses</th><th>Reported effect</th></tr></thead><tbody>
 <tr data-search="burning claw fire physical ignores defensive boosts damage"><td><strong>Burning Claw</strong></td><td>Fire · Physical</td><td>60</td><td>100%</td><td>15</td><td>Ignores the target's defensive boosts. A useful example of a lower-power move with a specific answer to defensive setup.</td></tr>
 <tr data-search="caltrops earth status field hazard grounded entry layers"><td><strong>Caltrops</strong></td><td>Earth · Status</td><td>—</td><td>—</td><td>20</td><td>Places spikes on the opposing side. Grounded Eleons take damage when they enter; additional layers increase the effect, up to three.</td></tr>
 <tr data-search="calamitous kick martial physical recoil miss half maximum health"><td><strong>Calamitous Kick</strong></td><td>Martial · Physical</td><td>120</td><td>90%</td><td>5</td><td>A high-power attack with a meaningful failure cost: if it misses, the user loses half of its maximum Health.</td></tr>
 <tr data-search="drain seed flora status drain health 1/16 opponents flora unaffected"><td><strong>Drain Seed</strong></td><td>Flora · Status</td><td>—</td><td>95%</td><td>20</td><td>Drains 1/16 of each opposing Eleon's maximum Health at the end of the turn and restores it to the Eleon in the user's original position. Flora targets are unaffected.</td></tr>
-</tbody></table>
+<tr data-search="floral hex flora magical 80 90 status poison sleep paralyze seed floruxie"><td><strong>Floral Hex</strong></td><td>Flora · Magical</td><td>80</td><td>90%</td><td>10</td><td>May Poison, put the target to Sleep, Paralyze it or seed it. A multi-effect attack associated with Floruxie.</td></tr>
+<tr data-search="static shock electric status paralysis paralyze instant"><td><strong>Static Shock</strong></td><td>Electric · Status</td><td>—</td><td>90%</td><td>20</td><td>Instantly Paralyzes the target. It trades direct damage for immediate control.</td></tr>
+<tr data-search="great vibration earth magical 90 100 10 grounded all target"><td><strong>Great Vibration</strong></td><td>Earth · Magical</td><td>90</td><td>100%</td><td>10</td><td>Hits all grounded Eleons, so its target coverage can matter more than a single-target move's power.</td></tr>
+<tr data-search="vita pollen bug magical 75 100 15 heal ally half maximum health"><td><strong>Vita Pollen</strong></td><td>Bug · Magical</td><td>75</td><td>100%</td><td>15</td><td>Damages an opponent, but heals an ally for half its maximum Health when used on a teammate.</td></tr></tbody></table>
 
 <h2>How to choose four battle skills</h2>
 <div class="cards">
@@ -62,7 +65,7 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--quiet);font-s
 <p>The move list can change when a patch adjusts a description or a skill's role. A launch update, for example, documents Drain Seed as a Status effect rather than a field hazard. Re-open the move panel in game before relying on old descriptions or screenshots.</p>
 <p class="note">This page intentionally does not reproduce every skill name, learn level or Eleon-user mapping from another site's full database. We add a move only when its practical detail can be checked and its inclusion adds a distinct player-facing explanation.</p>
 
-<div class="sources">Sources checked: <a href="https://bloxinformer.com/wikis/eleons/skills/" target="_blank" rel="noopener noreferrer">BloxInformer skills index</a>; <a href="https://www.game.guide/eleons/skills" target="_blank" rel="noopener noreferrer">Game Guide skill reference</a>; <a href="https://eleons.wiki/updates/" target="_blank" rel="noopener noreferrer">Eleons launch update notes</a>. These are independent community references, not a developer-published skill export. Related: <a href="/stats/">stat guide</a>, <a href="/type-chart/">type matchup guide</a>, and <a href="/evolutions/">evolution guide</a>.</div>
+<div class="sources">Sources checked: <a href="https://bloxinformer.com/wikis/eleons/skills/" target="_blank" rel="noopener noreferrer">BloxInformer skills index</a>; <a href="https://eleonsatlas.com/moves/" target="_blank" rel="noopener noreferrer">Eleons Atlas move type and mechanics index</a>; <a href="https://www.game.guide/eleons/skills" target="_blank" rel="noopener noreferrer">Game Guide skill reference</a>; <a href="https://eleons.wiki/updates/" target="_blank" rel="noopener noreferrer">Eleons launch update notes</a>. These are independent community references, not a developer-published skill export. Related: <a href="/stats/">stat guide</a>, <a href="/type-chart/">type matchup guide</a>, and <a href="/evolutions/">evolution guide</a>.</div>
 </main>
 <script>
 (function(){
