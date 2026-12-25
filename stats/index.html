@@ -59,6 +59,21 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--quiet);font-s
 #statIndexTable td:first-child a:hover{text-decoration:underline}
 #statIndexTable tr[hidden]{display:none}
 @media(max-width:680px){.catalog-controls{grid-template-columns:1fr}.stat-directory{padding:13px}}
+
+.stat-compare{margin:18px 0 30px;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--panel)}
+.specimen-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.specimen-card{min-width:0;padding:16px;border:1px solid var(--line);border-radius:13px;background:var(--bg2)}
+.specimen-card h3{margin:0 0 12px;color:var(--lime);font:400 22px var(--serif)}
+.specimen-card label{display:block;margin:0 0 5px;color:var(--muted);font-size:10px;font-weight:800}
+.specimen-card input{width:100%;min-height:39px;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:rgba(255,255,255,.035);color:var(--ink);font:inherit;font-size:12px}
+.specimen-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.specimen-summary{min-height:34px;margin:12px 0 0;color:var(--quiet);font-size:10px;line-height:1.6}
+.compare-actions{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:15px}
+.compare-button,.compare-reset{min-height:40px;padding:9px 15px;border-radius:999px;font:800 10px var(--sans);cursor:pointer}
+.compare-button{border:1px solid transparent;background:var(--lime);color:#15200d}
+.compare-reset{border:1px solid var(--line);background:transparent;color:var(--ink)}
+.compare-result{margin:14px 0 0;padding:12px 14px;border:1px solid var(--line);border-radius:10px;color:var(--muted);font-size:11px;line-height:1.7}
+@media(max-width:680px){.specimen-grid{grid-template-columns:1fr}.stat-compare{padding:12px}}
 </style></head><body>
 <header><div class="wrap header-inner"><a class="brand" href="/"><b>E</b> Eleons Tier List</a><nav aria-label="Main navigation"><a href="/">Tier List</a><a href="/starters/">Starters</a><a href="/catching/">Catching</a><a href="/lush-longtrail/">Route 1</a><a href="/evolution/">Evolution</a><a href="/stats/">Stats</a><a href="/about/">About</a></nav></div></header>
 <main class="wrap">
@@ -90,18 +105,37 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--quiet);font-s
 <p>Do not assume that Attack is always the damage stat or that a high Speed grade automatically makes a creature powerful. Open the skill list and check whether each move is Physical, Magical or a status move. A creature with excellent Attack but a mostly Magical move set may not use that potential as efficiently as a creature whose skills match its stronger offensive stat.</p>
 
 
-<h2>Searchable Eleon base-stat directory</h2>
-<p>Use this small reference index to compare species profiles before training. It currently includes 15 source-checked entries—not the complete Eleon-Pedia. The figures below are community-derived base stats; the game displays an individual creature's calculated stats after level, Star Points, nature and Training Points are applied.</p>
-<section class="stat-directory" aria-label="Search and filter Eleon base stats">
-  <div class="catalog-controls">
-    <div><label for="statSearch">Search by Eleon</label><input id="statSearch" type="search" placeholder="Search species name…" autocomplete="off"></div>
-    <div><label for="statTypeFilter">Filter by type</label><select id="statTypeFilter"><option value="all">All types</option><option>Fire</option><option>Flora</option><option>Water</option><option>Electric</option><option>Earth</option><option>Frost</option><option>Martial</option><option>Metal</option><option>Toxic</option><option>Psychic</option><option>Air</option><option>Soul</option><option>Fairy</option><option>Dark</option></select></div>
-    <div><label for="statFocusFilter">Filter by highest base stat</label><select id="statFocusFilter"><option value="all">Any stat</option><option value="hp">HP</option><option value="atk">Attack</option><option value="def">Defense</option><option value="matk">Magic Attack</option><option value="mdef">Magic Defense</option><option value="spd">Speed</option></select></div>
+
+<h2>Compare Eleon stats from your own game data</h2>
+<p>Enter the six numeric stats shown in the game's details panel for two Eleons. This comparison tool does not ship a copied species roster or prefilled third-party stat table; it works only with the values you provide.</p>
+<section class="stat-compare" aria-label="Compare two Eleons using manually entered stats">
+ <div class="specimen-grid">
+  <div class="specimen-card">
+  <h3>Eleon A</h3>
+  <label for="specimenAName">Eleon name (optional)</label>
+  <input id="specimenAName" type="text" maxlength="40" placeholder="Enter name">
+  <div class="specimen-fields">
+   <div><label for="specimenA_hp">HP</label><input id="specimenA_hp" type="number" min="0" max="9999" step="1" inputmode="numeric" placeholder="—"></div><div><label for="specimenA_atk">Attack</label><input id="specimenA_atk" type="number" min="0" max="9999" step="1" inputmode="numeric" placeholder="—"></div><div><label for="specimenA_def">Defense</label><input id="specimenA_def" type="number" min="0" max="9999" step="1" inputmode="numeric" placeholder="—"></div><div><label for="specimenA_matk">Magic Attack</label><input id="specimenA_matk" type="number" min="0" max="9999" step="1" inputmode="numeric" placeholder="—"></div><div><label for="specimenA_mdef">Magic Defense</label><input id="specimenA_mdef" type="number" min="0" max="9999" step="1" inputmode="numeric" placeholder="—"></div><div><label for="specimenA_spd">Speed</label><input id="specimenA_spd" type="number" min="0" max="9999" step="1" inputmode="numeric" placeholder="—"></div>
   </div>
-  <p class="catalog-count" id="statCount" aria-live="polite">Showing 15 of 15 entries</p>
-  <div class="stat-table-scroll"><table id="statIndexTable"><thead><tr><th>Eleon</th><th>Type</th><th>HP</th><th>ATK</th><th>DEF</th><th>MATK</th><th>MDEF</th><th>SPD</th><th>Total</th><th>Highest</th></tr></thead><tbody><tr data-name="scoraptor" data-types="fire" data-focus="spd"><td><a href="https://bloxinformer.com/wikis/eleons/scoraptor/" target="_blank" rel="noopener noreferrer">Scoraptor</a></td><td>Fire</td><td>50</td><td>55</td><td>35</td><td>60</td><td>35</td><td>75</td><td><strong>310</strong></td><td>SPD</td></tr><tr data-name="vinuki" data-types="flora" data-focus="matk"><td><a href="https://bloxinformer.com/wikis/eleons/vinuki/" target="_blank" rel="noopener noreferrer">Vinuki</a></td><td>Flora</td><td>55</td><td>20</td><td>40</td><td>80</td><td>50</td><td>65</td><td><strong>310</strong></td><td>MATK</td></tr><tr data-name="cascub" data-types="water" data-focus="atk"><td><a href="https://bloxinformer.com/wikis/eleons/cascub/" target="_blank" rel="noopener noreferrer">Cascub</a></td><td>Water</td><td>60</td><td>65</td><td>60</td><td>35</td><td>50</td><td>40</td><td><strong>310</strong></td><td>ATK</td></tr><tr data-name="scorvern" data-types="fire electric" data-focus="matk"><td><a href="https://bloxinformer.com/wikis/eleons/scorvern/" target="_blank" rel="noopener noreferrer">Scorvern</a></td><td>Fire · Electric</td><td>65</td><td>95</td><td>60</td><td>125</td><td>60</td><td>120</td><td><strong>525</strong></td><td>MATK</td></tr><tr data-name="floruxie" data-types="flora psychic" data-focus="matk"><td><a href="https://bloxinformer.com/wikis/eleons/floruxie/" target="_blank" rel="noopener noreferrer">Floruxie</a></td><td>Flora · Psychic</td><td>95</td><td>35</td><td>60</td><td>130</td><td>110</td><td>95</td><td><strong>525</strong></td><td>MATK</td></tr><tr data-name="excalibear" data-types="water metal" data-focus="def"><td><a href="https://bloxinformer.com/wikis/eleons/excalibear/" target="_blank" rel="noopener noreferrer">Excalibear</a></td><td>Water · Metal</td><td>100</td><td>110</td><td>120</td><td>55</td><td>85</td><td>55</td><td><strong>525</strong></td><td>DEF</td></tr><tr data-name="brawlcicle" data-types="frost martial" data-focus="atk"><td><a href="https://bloxinformer.com/wikis/eleons/brawlcicle/" target="_blank" rel="noopener noreferrer">Brawlcicle</a></td><td>Frost · Martial</td><td>90</td><td>105</td><td>80</td><td>20</td><td>60</td><td>70</td><td><strong>425</strong></td><td>ATK</td></tr><tr data-name="magnatlas" data-types="electric earth" data-focus="hp"><td><a href="https://bloxinformer.com/wikis/eleons/magnatlas/" target="_blank" rel="noopener noreferrer">Magnatlas</a></td><td>Electric · Earth</td><td>165</td><td>35</td><td>55</td><td>65</td><td>60</td><td>25</td><td><strong>405</strong></td><td>HP</td></tr><tr data-name="alchetoad" data-types="toxic psychic" data-focus="hp"><td><a href="https://bloxinformer.com/wikis/eleons/alchetoad/" target="_blank" rel="noopener noreferrer">Alchetoad</a></td><td>Toxic · Psychic</td><td>132</td><td>39</td><td>92</td><td>76</td><td>121</td><td>43</td><td><strong>503</strong></td><td>HP</td></tr><tr data-name="quinferno" data-types="fire air" data-focus="spd"><td><a href="https://bloxinformer.com/wikis/eleons/quinferno/" target="_blank" rel="noopener noreferrer">Quinferno</a></td><td>Fire · Air</td><td>75</td><td>105</td><td>65</td><td>55</td><td>60</td><td>125</td><td><strong>485</strong></td><td>SPD</td></tr><tr data-name="liligard" data-types="flora metal" data-focus="atk"><td><a href="https://bloxinformer.com/wikis/eleons/liligard/" target="_blank" rel="noopener noreferrer">Liligard</a></td><td>Flora · Metal</td><td>85</td><td>165</td><td>90</td><td>35</td><td>75</td><td>150</td><td><strong>600</strong></td><td>ATK</td></tr><tr data-name="fountal" data-types="water fairy" data-focus="mdef"><td><a href="https://bloxinformer.com/wikis/eleons/fountal/" target="_blank" rel="noopener noreferrer">Fountal</a></td><td>Water · Fairy</td><td>104</td><td>37</td><td>65</td><td>108</td><td>122</td><td>76</td><td><strong>512</strong></td><td>MDEF</td></tr><tr data-name="accoldt" data-types="frost soul" data-focus="matk"><td><a href="https://bloxinformer.com/wikis/eleons/accoldt/" target="_blank" rel="noopener noreferrer">Accoldt</a></td><td>Frost · Soul</td><td>75</td><td>25</td><td>35</td><td>85</td><td>50</td><td>80</td><td><strong>350</strong></td><td>MATK</td></tr><tr data-name="morbrave" data-types="martial" data-focus="atk"><td><a href="https://bloxinformer.com/wikis/eleons/morbrave/" target="_blank" rel="noopener noreferrer">Morbrave</a></td><td>Martial</td><td>100</td><td>165</td><td>100</td><td>45</td><td>35</td><td>85</td><td><strong>530</strong></td><td>ATK</td></tr><tr data-name="morsplit" data-types="dark" data-focus="spd"><td><a href="https://bloxinformer.com/wikis/eleons/morsplit/" target="_blank" rel="noopener noreferrer">Morsplit</a></td><td>Dark</td><td>110</td><td>105</td><td>75</td><td>45</td><td>75</td><td>120</td><td><strong>530</strong></td><td>SPD</td></tr></tbody></table></div>
-  <p class="catalog-note">The "Highest" column identifies the largest single base-stat value in this species profile; ties are shown where applicable. Select a species name to open its source entry. Clear the filters to restore all 15 records.</p>
+  <p class="specimen-summary" id="specimenASummary">Enter six in-game stats, then compare.</p>
+ </div>
+  <div class="specimen-card">
+  <h3>Eleon B</h3>
+  <label for="specimenBName">Eleon name (optional)</label>
+  <input id="specimenBName" type="text" maxlength="40" placeholder="Enter name">
+  <div class="specimen-fields">
+   <div><label for="specimenB_hp">HP</label><input id="specimenB_hp" type="number" min="0" max="9999" step="1" inputmode="numeric" placeholder="—"></div><div><label for="specimenB_atk">Attack</label><input id="specimenB_atk" type="number" min="0" max="9999" step="1" inputmode="numeric" placeholder="—"></div><div><label for="specimenB_def">Defense</label><input id="specimenB_def" type="number" min="0" max="9999" step="1" inputmode="numeric" placeholder="—"></div><div><label for="specimenB_matk">Magic Attack</label><input id="specimenB_matk" type="number" min="0" max="9999" step="1" inputmode="numeric" placeholder="—"></div><div><label for="specimenB_mdef">Magic Defense</label><input id="specimenB_mdef" type="number" min="0" max="9999" step="1" inputmode="numeric" placeholder="—"></div><div><label for="specimenB_spd">Speed</label><input id="specimenB_spd" type="number" min="0" max="9999" step="1" inputmode="numeric" placeholder="—"></div>
+  </div>
+  <p class="specimen-summary" id="specimenBSummary">Enter six in-game stats, then compare.</p>
+ </div>
+ </div>
+ <div class="compare-actions">
+  <button type="button" class="compare-button" id="compareStatsButton">Compare stats</button>
+  <button type="button" class="compare-reset" id="resetStatsButton">Clear values</button>
+ </div>
+ <p class="compare-result" id="compareStatsResult" role="status" aria-live="polite">Add the six numeric stats for both Eleons to see the comparison.</p>
 </section>
+<div class="note">Use values from the same level where possible. In-game displayed stats can differ because of level, Star Points, nature and Training Points. The tool totals the values you enter and identifies each specimen's highest displayed stat; it does not calculate battle damage or decide which Eleon is stronger overall. All calculations run in your browser. Values are not sent to this site by this tool.</div>
 
 <h2>Eleons Star Points: what the grades really mean</h2>
 <p>Star Points (often shortened to SP) represent an individual Eleon's natural potential in each of its six stats. The public community reference describes a range from 1 to 31 Star Points for each stat. The game displays the value as a letter grade, from F at the low end to S at the maximum. The grade beside Attack, for example, is the Star Point grade for Attack; it is not a direct label for the creature's current Attack number.</p>
@@ -221,6 +255,55 @@ footer{border-top:1px solid var(--line);padding:22px 0;color:var(--quiet);font-s
   typeFilter.addEventListener('change',filter);
   focusFilter.addEventListener('change',filter);
   filter();
+})();
+</script>
+
+<script>
+(function(){
+ const keys=["hp","atk","def","matk","mdef","spd"];
+ const labels={hp:"HP",atk:"Attack",def:"Defense",matk:"Magic Attack",mdef:"Magic Defense",spd:"Speed"};
+ const result=document.getElementById("compareStatsResult");
+ const button=document.getElementById("compareStatsButton");
+ const reset=document.getElementById("resetStatsButton");
+ function readSpecimen(letter){
+  const prefix="specimen"+letter;
+  const name=document.getElementById(prefix+"Name").value.trim()||("Eleon "+letter);
+  const values={};
+  for(const key of keys){
+   const raw=document.getElementById(prefix+"_"+key).value.trim();
+   if(raw==="") return {valid:false,name:name};
+   const value=Number(raw);
+   if(!Number.isFinite(value)||value<0||value>9999) return {valid:false,name:name};
+   values[key]=value;
+  }
+  const total=keys.reduce((sum,key)=>sum+values[key],0);
+  const highest=Math.max(...keys.map(key=>values[key]));
+  const focus=keys.filter(key=>values[key]===highest).map(key=>labels[key]).join(", ");
+  return {valid:true,name:name,values:values,total:total,highest:focus,highestValue:highest};
+ }
+ function render(letter,data){
+  document.getElementById("specimen"+letter+"Summary").textContent=data.name+": total "+data.total+" · highest displayed stat: "+data.highest+" ("+data.highestValue+").";
+ }
+ button.addEventListener("click",function(){
+  const a=readSpecimen("A"),b=readSpecimen("B");
+  if(!a.valid||!b.valid){
+   result.textContent="Enter all six non-negative numeric stats for both Eleons. Use the displayed in-game numbers and compare specimens at the same level where possible.";
+   return;
+  }
+  render("A",a);render("B",b);
+  const verdict=a.total===b.total?"Both have the same total.":a.name+" has the higher total by "+Math.abs(a.total-b.total)+".";
+  const differences=keys.map(key=>{
+   const delta=a.values[key]-b.values[key];
+   return labels[key]+": "+(delta>0?a.name+" +"+delta:delta<0?b.name+" +"+Math.abs(delta):"equal");
+  }).join(" · ");
+  result.textContent=verdict+" "+a.name+" highest: "+a.highest+". "+b.name+" highest: "+b.highest+". Per-stat differences: "+differences+". A higher total alone does not establish overall battle strength.";
+ });
+ reset.addEventListener("click",function(){
+  document.querySelectorAll(".specimen-card input").forEach(function(input){input.value="";});
+  document.getElementById("specimenASummary").textContent="Enter six in-game stats, then compare.";
+  document.getElementById("specimenBSummary").textContent="Enter six in-game stats, then compare.";
+  result.textContent="Add the six numeric stats for both Eleons to see the comparison.";
+ });
 })();
 </script>
 </body></html>
