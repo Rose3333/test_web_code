@@ -54,7 +54,7 @@ Review game changes and well-sourced community testing every 2–3 days during t
 4. Update `lastmod` in `sitemap.xml`.
 5. Commit to `main`; Vercel's Git integration deploys from the branch.
 
-Current content was last reviewed December 23, 2026. The list contains 21 provisional ranked entries and 18 unranked research-queue entries. Placements may change with patches and better evidence.
+Core guide content was reviewed December 25, 2026. The list contains 21 provisional ranked entries and 18 unranked research-queue entries. Placements may change with patches and better evidence.
 
 ## Content rights and affiliation
 
