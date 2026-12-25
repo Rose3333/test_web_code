@@ -1,0 +1,14 @@
+{
+  "redirects": [
+    {
+      "source": "/evolution",
+      "destination": "/evolutions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/evolution/",
+      "destination": "/evolutions/",
+      "statusCode": 301
+    }
+  ]
+}
